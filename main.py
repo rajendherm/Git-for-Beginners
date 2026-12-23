@@ -19,5 +19,9 @@ from utils.calculator import power_nums
 if __name__ == "__main__":  
     result = power_nums(2, 3)
     print(f"The power result is: {result}")
+from utils.calculator import multiply_nums
+if __name__ == "__main__":  
+    result = multiply_nums(6, 7)
+    print(f"The product is: {result}")
 
     

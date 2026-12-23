@@ -10,5 +10,9 @@ if __name__ == "__main__":
         print(f"The division result is: {result}")
     except ValueError as e:
         print(e)
+from utils.calculator import subtract_nums
+if __name__ == "__main__":  
+    result = subtract_nums(10, 4)
+    print(f"The difference is: {result}")
 
-    
+     

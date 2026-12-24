@@ -8,3 +8,5 @@ A simple python project used to learn the basics of Git and GitHub.
 
 ## How to Run 
 `python main.py`
+
+Please refer to the below documentation
